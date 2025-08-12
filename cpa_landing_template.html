@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>عرض خاص - احصل على مكافأتك الآن</title>
+  <meta name="description" content="صفحة هبوط احترافية لعروض CPA. نسخة جاهزة للرفع والتعديل - تدعم الجوال وسهلة التخصيص.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f6f8fb;--card:#ffffff;--accent:#ff6b6b;--muted:#6b7280;--maxw:900px;
+    }
+    *{box-sizing:border-box;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans Arabic', 'Helvetica Neue', Arial;}
+    html,body{height:100%;margin:0;background:var(--bg);color:#0f172a}
+    .container{max-width:var(--maxw);margin:24px auto;padding:16px}
+    .hero{display:flex;gap:20px;align-items:center;background:linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.9));padding:20px;border-radius:14px;box-shadow:0 6px 18px rgba(12,20,40,0.06)}
+    .hero-visual{flex:0 0 160px}
+    .hero-visual img{width:100%;height:auto;border-radius:10px}
+    .hero-content{flex:1}
+    h1{margin:0 0 8px;font-size:20px}
+    p.lead{margin:0 0 14px;color:var(--muted)}
+    .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{background:var(--accent);color:#fff;padding:12px 18px;border-radius:10px;border:0;font-weight:600;cursor:pointer;text-decoration:none}
+    .btn.secondary{background:#fff;color:var(--accent);border:1px solid var(--accent)}
+    .features{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:16px}
+    .feature{background:var(--card);padding:12px;border-radius:10px;box-shadow:0 4px 10px rgba(12,20,40,0.04)}
+    .trust{display:flex;gap:12px;align-items:center;margin-top:14px}
+    .trust img{height:36px}
+    .countdown{margin-top:12px;color:#b91c1c;font-weight:600}
+    .steps{margin-top:18px}
+    ol{padding-inline-start:20px;margin:0}
+    .footer{margin-top:18px;padding:12px;text-align:center;color:var(--muted);font-size:13px}
+    input[type=email]{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef8}
+    /* responsive */
+    @media (max-width:700px){.hero{flex-direction:column}.hero-visual{width:80%}.features{grid-template-columns:1fr}}
+    /* small cookie consent */
+    .consent{position:fixed;left:16px;right:16px;bottom:16px;background:var(--card);padding:12px;border-radius:10px;box-shadow:0 8px 24px rgba(2,6,23,0.08);display:flex;gap:10px;align-items:center;justify-content:space-between}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <div class="hero-visual">
+        <!-- Replace with your visual -->
+        <img src="https://assets.codepen.io/2729/placeholder.png" alt="Offer visual">
+      </div>
+      <div class="hero-content">
+        <h1>احصل على هديتك الآن — عرض محدود</h1>
+        <p class="lead">سجّل في ثوانٍ واحصل على مكافأة فورية. لا حاجة لبطاقة ائتمان. العرض صالح للبلدان المحددة فقط.</p>
+
+        <div class="cta-row">
+          <!-- Affiliate link will be opened by JS to allow tracking and validation -->
+          <a id="cta-main" class="btn" href="#">احصل على العرض الآن</a>
+          <a id="cta-alt" class="btn secondary" href="#">أعرف المزيد</a>
+        </div>
+
+        <div class="trust">
+          <div>تم الاستفادة من العرض من قبل <strong id="users-count">124,321</strong> شخص</div>
+        </div>
+
+        <div class="countdown" id="countdown">العرض ينتهي خلال: <span id="timer">23:59:59</span></div>
+
+        <div class="features">
+          <div class="feature"><strong>سريع</strong><div style="color:var(--muted)">التسجيل ياخذ أقل من دقيقة</div></div>
+          <div class="feature"><strong>موثوق</strong><div style="color:var(--muted)">مستخدمون حقيقيون وآراء إيجابية</div></div>
+          <div class="feature"><strong>آمن</strong><div style="color:var(--muted)">لا يتم مشاركة بياناتك دون موافقتك</div></div>
+          <div class="feature"><strong>متوافق مع الجوال</strong><div style="color:var(--muted)">تصميم سريع وخفيف</div></div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:14px;background:var(--card);padding:14px;border-radius:12px;box-shadow:0 6px 16px rgba(12,20,40,0.04)">
+      <h2 style="margin:0 0 8px">كيف يعمل العرض؟</h2>
+      <div class="steps">
+        <ol>
+          <li>اضغط على "احصل على العرض" — سيتم تحويلك لصفحة العرض.</li>
+          <li>أكمل الإجراء المطلوب (تسجيل، تحميل، إجابة استبيان).</li>
+          <li>بعد التحقق تحصل على المكافأة داخل 24-72 ساعة (حسب شروط العرض).</li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div>ملاحظة: هذه الصفحة تُستخدم للترويج لعروض تابعة — تأكد من قراءة شروط العرض على موقع المعلن.</div>
+      <div style="margin-top:8px">© <span id="year"></span> YourBrand</div>
+    </div>
+  </div>
+
+  <!-- Cookie / consent box -->
+  <div id="consent" class="consent" style="display:none">
+    <div style="flex:1">نستخدم ملفات تعريف الارتباط لتحسين تجربتك. باستمرارك في الموقع أنت توافق.</div>
+    <div style="display:flex;gap:8px">
+      <button id="decline" class="btn secondary">رفض</button>
+      <button id="accept" class="btn">قبول</button>
+    </div>
+  </div>
+
+  <script>
+    // ========== CONFIG: customize these ===========
+    const AFFILIATE_LINK = 'https://YOUR_AFFILIATE_LINK_HERE'; // <-- Put your CPA affiliate URL
+    const ALTERNATE_URL = 'https://example.com/terms'; // optional
+    const OFFER_EXPIRY = Date.now() + (1000 * 60 * 60 * 24); // default 24 hours from load - change as needed
+    // ==============================================
+
+    // Basic DOM wiring
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const cta = document.getElementById('cta-main');
+    const ctaAlt = document.getElementById('cta-alt');
+    const timerEl = document.getElementById('timer');
+
+    // Tracking click before redirecting (simple)
+    function redirectWithTracking(url){
+      try{
+        // example: record to your analytics (fetch to your server) - omitted here
+        // fetch('/track-click', {method:'POST', body: JSON.stringify({url})});
+      }catch(e){/*fail silently*/}
+      // small delay for tracking
+      setTimeout(()=>{ window.location.href = url; }, 250);
+    }
+
+    cta.addEventListener('click', function(e){
+      e.preventDefault();
+      // Optional: basic geo/country block or device check (example)
+      // if(!/Mobi/.test(navigator.userAgent)) return alert('Offer available on mobile only');
+
+      // Open affiliate link via redirectWithTracking
+      redirectWithTracking(AFFILIATE_LINK);
+    });
+
+    ctaAlt.addEventListener('click', function(e){ e.preventDefault(); window.open(ALTERNATE_URL,'_blank'); });
+
+    // Countdown timer
+    function startCountdown(expiryMs){
+      function tick(){
+        const now = Date.now();
+        let diff = expiryMs - now;
+        if(diff < 0) diff = 0;
+        const hrs = Math.floor(diff / (1000*60*60));
+        const mins = Math.floor((diff % (1000*60*60)) / (1000*60));
+        const secs = Math.floor((diff % (1000*60)) / 1000);
+        timerEl.textContent = `${String(hrs).padStart(2,'0')}:${String(mins).padStart(2,'0')}:${String(secs).padStart(2,'0')}`;
+        if(diff>0) requestAnimationFrame(tick);
+      }
+      tick();
+    }
+    startCountdown(OFFER_EXPIRY);
+
+    // Simple users count animation
+    (function incUsers(){
+      const el = document.getElementById('users-count');
+      let n = parseInt(el.textContent.replace(/,/g,'')) || 120000;
+      function rnd(){ n += Math.floor(Math.random()*5); el.textContent = n.toLocaleString(); }
+      setInterval(rnd, 3000);
+    })();
+
+    // Cookie consent logic
+    const consent = document.getElementById('consent');
+    const accepted = localStorage.getItem('cpa_consent');
+    if(!accepted){ consent.style.display='flex'; }
+    document.getElementById('accept').addEventListener('click', ()=>{ localStorage.setItem('cpa_consent','1'); consent.style.display='none'; });
+    document.getElementById('decline').addEventListener('click', ()=>{ localStorage.setItem('cpa_consent','0'); consent.style.display='none'; });
+
+    // Basic security suggestion: always validate affiliate redirect server-side when possible to avoid hijacking.
+  </script>
+</body>
+</html>
